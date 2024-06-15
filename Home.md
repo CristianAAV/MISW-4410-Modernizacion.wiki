@@ -1,6 +1,12 @@
+# MISW4410 - 2024 - Modernización de Software
 
+# Integrantes
+Cristian Arnulfo Arias Vargas
+Emerson Chaparro Ampa
+Alex Santiago Meneses Sanchez
+Nicolas Potier Anzola
 
+Grupo 12 - UNIANDINOS
 
-
-
-<iframe width="560" height="315" src="https://youtu.be/HlsEc2uamcU" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+## Iniciar Aplicación:
+[![Iniciar Aplicación](https://img.youtube.com/vi/HlsEc2uamcU/0.jpg)](https://youtu.be/HlsEc2uamcU)
