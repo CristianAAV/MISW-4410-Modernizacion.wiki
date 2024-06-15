@@ -11,4 +11,4 @@
 # **Grupo 12 - UNIANDINOS**
 
 ## Iniciar Aplicación:
-[![Iniciar Aplicación](https://img.youtube.com/vi/HlsEc2uamcU/0.jpg)](https://youtu.be/HlsEc2uamcU)
+[![Iniciar Aplicación](https://img.youtube.com/vi/sMKRnS3bP_o/0.jpg)](https://youtu.be/sMKRnS3bP_o)
